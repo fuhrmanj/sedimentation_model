@@ -14,6 +14,11 @@ Particle motion in the horizontal directions follows the prescribed velocity fie
 
 Despite this simplification, the model allows for a **meaningful estimation of horizontal particle distributions** in riverine environments.
 
+
 ## Sedimentation and Erosion
 
 Following the method of Lane and Prandle, particles **sediment when they come into contact with the riverbed**. Once in the sediment, particles accumulate **erosion potential** over time. When this potential exceeds a threshold, particles erode and are **re-injected into the water column**, where they resume transport by the flow.
+
+## Getting Started
+
+An overview of the **basic and advanced functionality** of the model, including typical workflows and visualization options, is provided in the `example.ipynb` notebook.
